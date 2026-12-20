@@ -1,6 +1,17 @@
 # MOSAIC
 
-## Multimodal Operating System for Adaptive Intent and Care
+**Multimodal Operating System for Adaptive Intent and Care**
+
+비침습 멀티모달 일상 신호와 장기 맥락을 연결하는 일상 동행형 Agentic AI 코어의 연구 및 설계 프로젝트입니다.
+
+## 먼저 읽을 문서
+
+- [시스템 설계 개요](proposal/system_design/system_overview.md) — 연구 목표 및 전체 구조
+- [시스템 구조도](docs/diagrams/system_architecture.md) — 에이전트와 계층 연결
+- [컨소시엄 개요](proposal/consortium/consortium_overview.md) — 참여 기관 역할 및 계획
+- [전체 문서 맵](docs/README.md) — 문서별 읽기 순서
+
+<br />
 
 ## 1. 프로젝트 소개
 
@@ -25,6 +36,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 이 과제의 핵심 병목은 상담 기법 자체보다 시스템 설계에 있다. 비침습 데이터 획득, 멀티모달 상태표현 학습, 장기 메모리, Planning and Reasoning, 멀티에이전트 오케스트레이션, Safety and Alignment가 모두 중심 기술요소이기 때문이다. 따라서 MOSAIC은 심리 서비스 과제가 아니라, 정서 및 심리 지원을 첫 번째 대표 응용도메인으로 삼는 Agentic AI 코어 기술 과제로 해석하는 것이 타당하다.
 
 상세 문서: [proposal/consortium/consortium_overview.md](proposal/consortium/consortium_overview.md)
+
+<br />
 
 ## 4. 시스템 설계 철학
 
@@ -51,6 +64,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 1차 도메인은 직장인이다. 스마트폰, 캘린더, 메일, 메신저, 스마트워치 등 기존 디지털 도구를 통해 비침습 데이터 획득 구조를 현실적으로 검증할 수 있기 때문이다. 2차 도메인은 노년층 생활지원 및 건강관리이며, WiFi 신호, 공간 센서, 이벤트 기반 카메라, 심박, 활동량 등 생활공간 중심 입력 구조를 통해 비접촉·저침습 상태추정을 수행한다. MOSAIC은 직장인 환경에서 학습한 상태표현과 의도 추정 지표를 노년층 환경으로 전이하는 구조를 목표로 한다.
 
 상세 문서: [proposal/system_design/system_overview.md](proposal/system_design/system_overview.md)
+
+<br />
 
 ## 7. 컨소시엄 구조
 
@@ -82,6 +97,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 
 상세 문서: [proposal/consortium/role_matrix.md](proposal/consortium/role_matrix.md)
 
+<br />
+
 ## 9. 핵심 다이어그램 바로가기
 
 권장 첫 확인 다이어그램은 [system_architecture.md](docs/diagrams/system_architecture.md)이다.
@@ -103,6 +120,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 이 저장소는 README에서 전체 방향을 이해한 뒤, proposal 문서에서 기획과 컨소시엄 구조를 보고, diagrams 문서에서 구조를 시각적으로 확인하는 흐름으로 읽는 것이 가장 효율적이다.
 
 상세 문서: [docs/README.md](docs/README.md)
+
+<br />
 
 ## 11. 다음 작업 우선순위
 
