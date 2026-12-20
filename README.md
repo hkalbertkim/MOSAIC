@@ -1,6 +1,17 @@
 # MOSAIC
 
-## Multimodal Operating System for Adaptive Intent and Care
+**Multimodal Operating System for Adaptive Intent and Care**
+
+비침습 멀티모달 일상 신호와 장기 맥락을 연결하는 일상 동행형 Agentic AI 코어의 연구 및 설계 프로젝트입니다.
+
+## 먼저 읽을 문서
+
+- [시스템 설계 개요](proposal/system_design/system_overview.md) — 연구 목표 및 전체 구조
+- [시스템 구조도](docs/diagrams/system_architecture.md) — 에이전트와 계층 연결
+- [컨소시엄 개요](proposal/consortium/consortium_overview.md) — 참여 기관 역할 및 계획
+- [전체 문서 맵](docs/README.md) — 문서별 읽기 순서
+
+<br />
 
 ## 1. 프로젝트 소개
 
@@ -25,6 +36,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 이 과제의 핵심 병목은 상담 기법 자체보다 시스템 설계에 있다. 비침습 데이터 획득, 멀티모달 상태표현 학습, 장기 메모리, Planning and Reasoning, 멀티에이전트 오케스트레이션, Safety and Alignment가 모두 중심 기술요소이기 때문이다. 따라서 MOSAIC은 심리 서비스 과제가 아니라, 정서 및 심리 지원을 첫 번째 대표 응용도메인으로 삼는 Agentic AI 코어 기술 과제로 해석하는 것이 타당하다.
 
 상세 문서: [proposal/consortium/consortium_overview.md](proposal/consortium/consortium_overview.md)
+
+<br />
 
 ## 4. 시스템 설계 철학
 
@@ -52,6 +65,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 
 상세 문서: [proposal/system_design/system_overview.md](proposal/system_design/system_overview.md)
 
+<br />
+
 ## 7. 컨소시엄 구조
 
 권장 컨소시엄은 AI 및 Agentic AI 팀이 중심이 되고, 정서 및 심리 전문기관은 도메인 정책과 개입 적절성 검토, 위험 기준 수립, Safety and Alignment 검증 계층으로 참여하는 구조이다. 즉, 과제 전체 리드는 심리 서비스 기관이 아니라 멀티모달 데이터 처리와 코어 엔진 설계를 수행할 수 있는 AI 중심 조직이 맡아야 한다.
@@ -60,27 +75,19 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 
 ## 8. 기관별 역할 요약
 
-- 주관 AI업체: 과제 총괄 운영, 실증 운영, 제품화 및 사업화 총괄
-- 엑소노바: Agentic AI 코어 구조 설계, 상태표현 및 의도 추정 지표 설계, 전이 구조 설계
-- AI·ML 전문 대학연구소: 멀티모달 추론, 장기 메모리, Planning and Reasoning, 멀티에이전트 협업 구조, 성능평가
-- 메인 병원 또는 임상 파트너: 정서 개입 프로토콜, 위험 신호 정의, 고위험군 기준, Safety and Alignment 검증
-- 럭션: 개입 콘텐츠, intervention UX, 초기 사용자군 모집 및 파일럿 운영 지원
-- 옴니CNS: 생체신호 기반 보조 상태 추론, 일부 실증군 객관 지표 확보, 보정 데이터 지원
-- 실증 수요처: 직장인 사용자군 확보, 현장 검증, 도입 가능성 검토
-
-| 기관 | 역할 | 현재 상태 |
-|---|---|---|
-| 주관 AI업체 | 과제 총괄, 실증 운영, 사업화 총괄 | 미정 |
-| 엑소노바 | Agentic AI 코어 구조 설계, 전이 구조 설계 | 확정 |
-| AI·ML 전문 대학연구소 | 멀티모달 추론, 장기 메모리, Planning and Reasoning | 미정 |
-| 메인 병원 또는 임상 파트너 | 도메인 정책, 위험 기준, Safety and Alignment 검증 | 미정 |
-| 럭션 | 개입 콘텐츠, intervention UX, 파일럿 지원 | 확정 |
-| 옴니CNS | 생체신호 기반 보조 상태 추론, 보정 데이터 지원 | 확정 |
-| 실증 수요처 | 사용자군 확보, 현장 검증 | 미정 |
+- **주관 AI업체** (미정): 과제 총괄 운영, 실증 운영, 제품화 및 사업화 총괄
+- **엑소노바** (확정): Agentic AI 코어 구조 설계, 상태표현 및 의도 추정 지표 설계, 전이 구조 설계
+- **AI·ML 전문 대학연구소** (미정): 멀티모달 추론, 장기 메모리, Planning and Reasoning, 멀티에이전트 협업 구조, 성능평가
+- **메인 병원 또는 임상 파트너** (미정): 도메인 정책, 정서 개입 프로토콜, 위험 신호 정의, 고위험군 기준, Safety and Alignment 검증
+- **럭션** (확정): 개입 콘텐츠, intervention UX, 초기 사용자군 모집 및 파일럿 운영 지원
+- **옴니CNS** (확정): 생체신호 기반 보조 상태 추론, 일부 실증군 객관 지표 확보, 보정 데이터 지원
+- **실증 수요처** (미정): 직장인 사용자군 확보, 현장 검증, 도입 가능성 검토
 
 현재 확정 파트너는 엑소노바, 럭션, 옴니CNS이며, 주관 AI업체, AI·ML 전문 대학연구소, 메인 병원 파트너, 실증 수요처는 추가 확보가 필요하다.
 
 상세 문서: [proposal/consortium/role_matrix.md](proposal/consortium/role_matrix.md)
+
+<br />
 
 ## 9. 핵심 다이어그램 바로가기
 
@@ -103,6 +110,8 @@ MOSAIC은 비침습 일상 신호를 기반으로 사용자의 상태를 흐름�
 이 저장소는 README에서 전체 방향을 이해한 뒤, proposal 문서에서 기획과 컨소시엄 구조를 보고, diagrams 문서에서 구조를 시각적으로 확인하는 흐름으로 읽는 것이 가장 효율적이다.
 
 상세 문서: [docs/README.md](docs/README.md)
+
+<br />
 
 ## 11. 다음 작업 우선순위
 
